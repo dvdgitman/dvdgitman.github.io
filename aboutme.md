@@ -4,7 +4,7 @@ title: About Me
 subtitle: Blending backend development with DevOps expertise to build resilient and efficient systems.
 ---
 
-As an engineer with deep roots in DevOps and a current focus on Backend Development at Wix, I bring a holistic perspective to building software. My passion is creating systems that are not only powerful and scalable but also automated, maintainable, and reliable from the ground up.
+As an engineer with deep roots in DevOps and hands-on experience in Backend Development, I bring a holistic perspective to building software. My passion is creating systems that are not only powerful and scalable but also automated, maintainable, and reliable from the ground up.
 
 I believe that the best solutions come from a deep understanding of the entire development lifecycle, from code to cloud.
 
