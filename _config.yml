@@ -24,7 +24,7 @@ navbar-links:
   Resources:
     # Changed to be more relevant to your professional role.
     # You can link to a page you create with your favorite tools, tutorials, etc.
-    - My Resume: "https://drive.google.com/uc?export=download&id=13ehgU1nqNsq60Qy-b9ywqQNn65AdlEI2"
+    - My Resume: "/David-Gitman-Resume.pdf"
   # This links to your actual GitHub profile, not the theme creator's page.
   GitHub Profile: "https://github.com/dvdgitman"
 
