@@ -177,7 +177,8 @@ services:
         </section>
 
         <footer>
-            <p>&copy; 2025 David Gitman. Be'er Sheva, Israel.</p>
+            <p>&copy; <span id="year">2026</span> David Gitman. Be'er Sheva, Israel.</p>
+            <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
         </footer>
     </div>
 
